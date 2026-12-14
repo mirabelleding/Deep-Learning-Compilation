@@ -1,6 +1,6 @@
-# Deep Learning Experiments
+# Deep Learning Compilation
 
-A collection of experiments exploring neural network architectures, model development, hyperparameter optimization, and evaluation across classification, regression, image recognition, and generative modelling.
+A compilation of deep learning implementations exploring neural network architectures, model development, hyperparameter optimization, and evaluation across classification, regression, image recognition, and generative modelling.
 
 ## Experiments
 
@@ -15,5 +15,5 @@ A collection of experiments exploring neural network architectures, model develo
 
 ## Related Repositories
 
-- [Computational-Experiments](https://github.com/mirabelleding/Computational-Experiments) — Experiments in machine learning, optimization, statistical modelling, and data analytics.
+- [Applied-Computation-Compilation](https://github.com/mirabelleding/Applied-Computation-Compilation) — Applied computational studies in machine learning, optimization, statistical modelling, and data analytics.
 - [DCGAN-Human-Face](https://github.com/mirabelleding/DCGAN-Human-Face) — A dedicated project on synthetic human-face generation using deep convolutional GANs.
