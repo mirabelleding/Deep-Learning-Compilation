@@ -15,5 +15,6 @@ A compilation of deep learning implementations exploring neural network architec
 
 ## Related Repositories
 
-- [Applied-Computation-Compilation](https://github.com/mirabelleding/Applied-Computation-Compilation) — Applied computational studies in machine learning, optimization, statistical modelling, and data analytics.
 - [DCGAN-Human-Face](https://github.com/mirabelleding/DCGAN-Human-Face) — A dedicated project on synthetic human-face generation using deep convolutional GANs.
+- [Ensemble-Learning-Dota-2](https://github.com/mirabelleding/Ensemble-Learning-Dota-2) — Match outcome prediction through heterogeneous ensemble learning.
+- [Applied-Computation-Compilation](https://github.com/mirabelleding/Applied-Computation-Compilation) — Applied computational studies in machine learning, optimization, statistical modelling, and data analytics.
